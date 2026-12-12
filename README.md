@@ -15,7 +15,9 @@ centroid: 0.50,0.50
 self-similarity: 1.00
 ```
 
-This MVP computes a centroid and cosine similarity from local numeric rows; it does not load model weights.
+## How it works
+
+The input file holds one comma-separated numeric vector per row. The program averages each column to find the centroid, then prints that vector and its cosine similarity with itself. This gives a small baseline for vector experiments using saved numbers, without loading a model runtime.
 
 Run the test:
 
@@ -25,4 +27,4 @@ python test_vector.py
 
 Python standard library only. No model or network access is required.
 
-What is missing is listed in [ROADMAP.md](ROADMAP.md): activation capture adapters, labeled direction fitting, and intervention experiments.
+Further work is tracked in [ROADMAP.md](ROADMAP.md).
